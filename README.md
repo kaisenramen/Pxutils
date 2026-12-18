@@ -1,7 +1,7 @@
 # Pxutils Plugin
 
-An extension for **Aseprite** that helps with **pxls.space** workflows, including downscaling,
-color reduction, and analysis. Designed with **Clueless** users is mind.
+An extension for [Aseprite](https://github.com/aseprite/aseprite) that helps with [pxls.space](https://github.com/pxlsspace) workflows, including downscaling,
+color reduction, and analysis. Designed with [Clueless](https://github.com/pxlsspace/Clueless) users is mind.
 
 ---
 
